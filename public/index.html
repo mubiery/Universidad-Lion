@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universidad Authenticator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="formScreen" class="page">
+    <div class="shape top-shape"></div>
+    <div class="shape bottom-shape"></div>
+    <div class="dots"></div>
+    <div class="campus"></div>
+
+  <main class="page">
+    <section class="brand">
+      <div class="crest" aria-label="Logo Universidad Authenticator">
+        <div class="star">◆</div>
+        <div class="shield">
+          <div class="flame">♛</div>
+          <div class="book"></div>
+        </div>
+        <div class="laurel left"></div>
+        <div class="laurel right"></div>
+      </div>
+      <div class="uni">UNIVERSIDAD LiON</div>
+      <h1>AUTHENTICATOR</h1>
+      <p>Conocimiento · Integridad · Futuro</p>
+    </section>
+
+    <section class="login-card">
+      <h2>Bienvenido</h2>
+      <p class="subtitle">Accede a tu cuenta para continuar</p>
+      <div class="gold-line"></div>
+
+      <form id="answerForm">
+        <div class="field">
+          <div class="icon">👤</div>
+          <input id="respuesta1" autocomplete="off" placeholder="Usuario" required />
+        </div>
+
+        <div class="field">
+          <div class="icon">🔒</div>
+          <input id="respuesta2" autocomplete="off" placeholder="Contraseña" required />
+          <button class="eye" type="button" aria-label="mostrar respuesta">⌧</button>
+        </div>
+
+        <button class="forgot" type="button" id="adminLink">¿Olvidaste tu contraseña?</button>
+
+        <button class="primary" type="submit"><span>🔐</span> Iniciar sesión</button>
+      </form>
+
+      <div class="divider"><span></span><b>o continúa con</b><span></span></div>
+      <button class="google" type="button"><span class="g">G</span> Continuar con Google</button>
+
+      <p class="footer-text">¿No tienes una cuenta? <button id="adminLink2" type="button">Contacta a tu administrador</button></p>
+      <div id="message" class="message"></div>
+    </section>
+  </main>
+
+  <main id="adminLoginScreen" class="page hidden">
+    <section class="login-card admin-login">
+      <h2>Panel Profesor</h2>
+      <p class="subtitle">Ingresa profesor</p>
+      <form id="adminLoginForm">
+        <div class="field"><div class="icon">♙</div><input id="adminUser" placeholder="Usuario admin" required /></div>
+        <div class="field"><div class="icon">▣</div><input id="adminPass" placeholder="Clave admin" type="password" required /></div>
+        <button class="primary" type="submit">Entrar al panel</button>
+      </form>
+      <button class="plain" id="backToForm">Volver</button>
+      <div id="adminLoginMessage" class="message"></div>
+    </section>
+  </main>
+
+  <main id="adminScreen" class="admin-page hidden">
+    <section class="admin-card">
+      <div class="admin-top">
+        <div>
+          <span class="badge"></span>
+          <h2></h2>
+          <p>.</p>
+        </div>
+        <button class="secondary" id="backBtn">▣</button>
+      </div>
+      <div class="actions">
+        <button class="secondary" id="refreshBtn">▣</button>
+        <button class="danger" id="clearBtn">▣</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>▣▣▣▣▣▣▣</th>
+              <th> ▣▣▣▣▣▣▣</th>
+              <th> ▣▣▣▣▣▣▣</th>
+              <th>▣▣▣▣▣▣▣</th>
+              <th></th>
+              <th>▣▣▣▣▣▣▣</th>
+            </tr>
+          </thead>
+          <tbody id="answersTable"><tr><td colspan="6">Cargando...</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

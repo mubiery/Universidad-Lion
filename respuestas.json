@@ -1,0 +1,24 @@
+[
+  {
+    "id": "mr02m37prbnp5u",
+    "fecha": "2026-06-30T03:12:03.013Z",
+    "respuesta1": "jjjaajaja",
+    "respuesta2": "ajajajaaj",
+    "correcta1": false,
+    "correcta2": false,
+    "resultado": "Incorrecta",
+    "ip": "127.0.0.1",
+    "navegador": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+  },
+  {
+    "id": "mr02ondsckjut6",
+    "fecha": "2026-06-30T03:14:02.464Z",
+    "respuesta1": "aqajqhq",
+    "respuesta2": "ahaha",
+    "correcta1": false,
+    "correcta2": false,
+    "resultado": "Incorrecta",
+    "ip": "127.0.0.1",
+    "navegador": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+  }
+]

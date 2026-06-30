@@ -1,0 +1,12 @@
+{
+  "name": "universidad-render-google-style",
+  "version": "1.0.0",
+  "description": "Formulario academico con panel admin y almacenamiento JSON para Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
